@@ -1,8 +1,6 @@
 module github.com/codesenberg/bombardier
 
-go 1.22
-
-toolchain go1.24.0
+go 1.25
 
 require (
 	github.com/alecthomas/kingpin v2.2.6+incompatible
@@ -19,7 +17,7 @@ require (
 	github.com/alecthomas/template v0.0.0-20190718012654-fb15b899a751 // indirect
 	github.com/alecthomas/units v0.0.0-20240927000941-0f3dac36c52b // indirect
 	github.com/andybalholm/brotli v1.1.1 // indirect
-	github.com/klauspost/compress v1.18.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/mattn/go-runewidth v0.0.16 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
